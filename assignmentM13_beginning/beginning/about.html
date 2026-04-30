@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicons/favicon-16x16.png">
+    <link rel="manifest" href="images/favicons/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>About Purrfect Vibes</title>
+    <link rel="stylesheet" href="css1/reset.css">
+    <link rel="stylesheet" href="css1/styles.css">
+    <link rel="stylesheet" href="css1/css2.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> <!-- jQuery CDN -->
+    <script src="path/to/jquery.smooth-scroll.min.js"></script>
+</head>
+<body class="about">
+    <header>
+        <div class="container">
+            <a href="index.html"><img src="images/logo.png" alt="logo"></a>
+            <input type="checkbox" class="navToggler" id="navToggler">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a>
+                        <ul class="sub-menu">
+                            <li><a href="features.html#cat-care">Cat Care</a></li>
+                            <li><a href="features.html#quizzes">Quizzes</a></li>
+                            <li><a href="features.html#community">Community</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="community.html">Community</a></li>
+                    <li><a href="contact.html" class="button">Contact</a></li>
+                </ul>
+            </nav>
+            <label for="navToggler" class="navTogglerMenu" name="navToggler">
+                <img src="images/menu.svg" class="menuOpen" alt="menu">
+                <img src="images/x.svg" class="menuClose" alt="close">
+            </label>
+        </div>
+    </header>
+    <section class="title">
+        <div class="container">
+            <h1>About Us</h1>
+        </div>
+    </section>
+    <section class="container">
+        <div class="overview-container">
+            <div>
+                <h2>Company Overview</h2>
+                <p>At Purrfect Vibes, we're dedicated to creating a pawsitive impact for cat lovers everywhere. By combining creative innovation with heartfelt passion, we deliver engaging and community-focused solutions for feline enthusiasts, empowering them to enhance the well-being of their furry companions.</p>
+            </div>
+            <div>
+                <div class="video-container"><iframe src="https://www.youtube.com/embed/sI8NsYIyQ2A?si=wf94BvNOsV6cx9m4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="light-grey-bg">
+            <h2>Our Team</h2>
+            <div class="about-container container">
+                 <!-- Agnes -->
+                        <div class="about-block">
+                             <!-- <a href="#agnes-modal"> -->
+                        <img src="images/head-agnes.png" alt="Agnes">
+                        <p>
+                            <button class="open-modal-btn" data-target="#agnes-modal">Agnes</button><br>
+                            <em>Feline Nutrition Specialist</em>
+                        </p>
+                    
+                </div>
+                <!-- Damon -->
+                <div class="about-block">
+                    <!-- <a href="#damon-modal"> -->
+                        <img src="images/head-damon.png" alt="Damon">
+                        <p>
+                           <button class="open-modal-btn" data-target="#damon-modal">Damon</button><br>
+                            <em>Director of Feline Enrichment</em>
+                        </p>
+                   
+                </div>
+                <!-- Herbert   -->
+                        <div class="about-block">
+                             <!-- <a href="#herbert-modal"> -->
+                        <img src="images/head-herbert.png" alt="Herbert">
+                        <p>
+                           <button class="open-modal-btn" data-target="#herbert-modal">Herbert</button><br>
+                            <em>Chief Wellness Officer</em>
+                        </p>
+                    
+                </div>
+                <!-- Mike -->
+                        <div class="about-block">
+                             <!-- <a href="#mike-modal"> -->
+                        <img src="images/head-mike.png" alt="Mike">
+                        <p>
+                            <button class="open-modal-btn" data-target="#mike-modal">Mike</button><br>
+                            <em>Vice President of Cat Content</em>
+                        </p>
+                   
+                </div>
+             <!-- Ferris     -->
+                        <div class="about-block">
+                             <!-- <a href="#ferris-modal"> -->
+                        <img src="images/head-ferris.png" alt="Ferris">
+                        <p>
+                           <button class="open-modal-btn" data-target="#ferris-modal">Ferris</button><br>
+                            <em>Chief Financial Officer</em>
+                        </p>
+                    
+                </div>
+                </div> 
+                 </div>   
+                 <div class="modal" id="agnes-modal">
+                        <div class="modal-content">
+                             <span class="close">&times;</span>               
+                             <h3>Agnes</h3>
+                            <p>
+                                Agnes brings a wealth of expertise in feline dietary health, helping cat owners make informed decisions about their pets' nutrition. From crafting guides on balanced diets to highlighting the best treats, she ensures every feline fan has the tools to keep their cats healthy and happy.
+                            </p>
+                        </div>
+                 </div>   
+                  <div class="modal" id="damon-modal">
+                        <div class="modal-content">
+                             <span class="close">&times;</span>               
+                             <h3>Damon</h3>
+                            <p>
+                                Damon is our Director of Feline Enrichment, responsible for creating stimulating environments and activities that promote the physical and mental well-being of our cats. His work includes designing interactive toys, organizing play sessions, and developing enrichment programs that cater to the unique needs of each feline resident.
+                            </p>
+                        </div>
+                 </div>             
+                <div class="modal" id="herbert-modal">
+                        <div class="modal-content">
+                             <span class="close">&times;</span>             
+                            <h3>Herbert</h3>
+                            <p>
+                                Herbert is our Chief Wellness Officer, responsible for ensuring the overall health and well-being of our feline companions. His expertise lies in preventive care and promoting a balanced lifestyle for cats.
+                            </p>
+                        </div> 
+                    </div> 
+                       
+                <div class="modal" id="mike-modal">
+                        <div class="modal-content">
+                             <span class="close">&times;</span>             
+                            <h3>Mike</h3>
+                            <p>
+                                Mike is our Vice President of Cat Content, responsible for developing engaging and informative material for cat owners. His work includes creating educational resources, conducting interviews with experts, and producing compelling stories that highlight the unique bond between cats and their humans.
+                            </p>
+                        </div>
+                         </div> 
+                      
+                <div class="modal" id="ferris-modal">
+                        <div class="modal-content">
+                             <span class="close">&times;</span>             
+                            <h3>Ferris</h3>
+                            <p>
+                                Ferris is our Chief Financial Officer, responsible for managing our financial operations and ensuring the company's fiscal health. His work includes preparing financial reports, analyzing market trends, and developing strategies to optimize our revenue streams.
+                            </p>
+                        </div> 
+                </div>  
+                 <!-- </section> -->
+    </section>
+    <section class="container small careers-container">
+        <h2>Careers</h2>
+        <p>At Purrfect Vibes, we're always on the lookout for passionate cat enthusiasts and creative minds to join our growing team. Whether you're a content creator, community manager, or digital strategist, there's a place for you to help us spread pawsitive energy. Think you're the purrfect fit?<br><br>
+            <a href="mailto:hr@purrfectvibes.com?subject=MYRESUME&cc=herbert@purrfectvibes.com">Submit your resume today!</a></p>
+    
+        </section>
+
+    <footer>
+        <div>
+            <a href="#"><img src="images/facebook.svg" alt="Facebook"></a>
+            <a href="#"><img src="images/instagram.svg" alt="Instagram"></a>
+            <a href="#"><img src="images/youtube.svg" alt="Youtube"></a>
+        </div>
+        <p>
+            Contact Us<br>
+            Purrfect Vibes<br>
+            123 Whisker Lane<br>
+            Catopia City, CA 90210<br>
+            Tel. (800) PURR-VIBES (800-787-7842)<br>
+        </p>
+        <a href="#" id="back-to-top" title="Go to top">↑</a>
+    </footer>
+  <script>
+        $(function() {
+            //open modal
+            $('.open-modal-btn').click(function() {
+                $($(this).data('target')).show();
+            });
+
+            //close modal
+            $('.close').click(function() {
+                $(this).closest('.modal').hide();
+            });
+
+            //close modal if user is outside of it
+            $(window).click(function() {
+                if ($(event.target).is('.modal')) {
+                    $('.modal').hide();
+                }
+            });
+        });
+        $(document).ready(function() {
+    var btn = $('#back-to-top');
+
+    $(window).scroll(function() {
+        if ($(window).scrollTop() > 200) {
+            btn.addClass('show');
+        } else {
+            btn.removeClass('show');
+        }
+    });
+
+    btn.on('click', function(e) {
+        e.preventDefault();
+        $('html, body').animate({scrollTop: 0}, '200');
+    });
+});
+    </script>  
+</body>
+</html>
